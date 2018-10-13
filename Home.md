@@ -1,6 +1,8 @@
 # AYFM-Scheduling
 ## Scheduling assistant for "Apply Yourself to the Field Ministry"
 
+Note: **Assignment Planner** is the name of the software product. This is different than the repo name.
+
 The schedules created are only intended as *suggestions* to help make it easier and faster to create appropriate student assignments in a timely manner.
 
 ### What is AYFM Scheduling trying to solve?
