@@ -17,6 +17,7 @@ User (End User)
 # Abbreviations
 assgn.
 - Assignment
+
 hhold.
 - Householder
 
