@@ -1,7 +1,7 @@
 # AYFM-Scheduling
 ## Scheduling assistant for "Apply Yourself to the Field Ministry"
 
-Note: **Assignment Planner** is the name of the software product. This is different than the repo name.
+Note: **Assignment Planner** is the name of the software product. This is different than the repo name: AYFM-Scheduling.
 
 The schedules created are only intended as *suggestions* to help make it easier and faster to create appropriate student assignments in a timely manner.
 
@@ -33,5 +33,8 @@ This application facilitates the management of student activity and *suggests* m
 
 For the complete details visit the official instructions [here](https://www.jw.org/en/publications/jw-meeting-workbook/life-and-ministry-instructions/midweek-meeting/). 
 
-### Existing tools
+### How does Assignment Planner try to solve the problem?
+Assignment Planner generates suggestions for the next month of assignments using students who have not participated in the longest time (last participation time and type are the only factors considered). The user will adjust the suggestions to better fit the specific assignments given in the Workbook. Now the user can input the finalized schedule, fill the assignment slips, and export the months schedule for reference.
+
+### Alternative tools
 There are other tools that facilitate the scheduling of assignments. TheocBase is one of these. There is interest in exploring this application for understanding and identifying use cases. It can be found at theocbase.net along with its supporting documentation. Note that TheocBase manages all sections of midweek meeting and weekend meeting as well, but does not generate assignments.
