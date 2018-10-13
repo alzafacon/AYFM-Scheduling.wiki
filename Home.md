@@ -8,6 +8,8 @@ The schedules created are only intended as *suggestions* to help make it easier 
 ### What is AYFM Scheduling trying to solve?
 Apply Yourself to the Field Ministry (AYFM) is a section of the Jehovah's Witnesses midweek meeting. It is meant to help prepare those enrolled to better preach and teach (e.g. door-to-door).
 
+The challenge is scheduling these in a fair way. The brothers/sisters should not have to wait an excessively long time before being assigned and performing an assignment. Likewise, brothers/sisters should not be assigned so often that others are not given the chance to participate.
+
 The "Christian Congregation of Jehovah’s Witnesses" publishes a monthly workbook, "Our Christian Life and Ministry-Meeting Workbook," that details the sections of the midweek meetings (e.g. AYFM) for that month and the specific topics and talks under each section. Samples can be found [here](https://www.jw.org/en/publications/jw-meeting-workbook/).
 
 There are 5 assignments types under AYFM:
@@ -27,8 +29,9 @@ Sisters are not assigned to bible reading.
 
 Some topics from the Meeting Workbook may be more appropriate to assign to one person over another. This may be due to the person’s age, gender, or other factors that the _Life and Ministry Meeting Overseer_ making the assignments deems relevant.
 
-The challenge is scheduling these in a fair way. The brothers/sisters should not have to wait an excessively long time before being assigned and performing an assignment. Likewise, brothers/sisters should not be assigned so often that others are not given the chance to participate.
-
 This application facilitates the management of student activity and *suggests* monthly assignment schedules.
 
-For further details visit the official instructions [here](https://www.jw.org/en/publications/jw-meeting-workbook/life-and-ministry-instructions/midweek-meeting/).
+For the complete details visit the official instructions [here](https://www.jw.org/en/publications/jw-meeting-workbook/life-and-ministry-instructions/midweek-meeting/). 
+
+### Existing tools
+There are other tools that facilitate the scheduling of assignments. TheocBase is one of these. There is interest in exploring this application for understanding and identifying use cases. It can be found at theocbase.net along with its supporting documentation. Note that TheocBase manages all sections of midweek meeting and weekend meeting as well, but does not generate assignments.
